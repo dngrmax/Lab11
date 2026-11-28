@@ -1,0 +1,7 @@
+opencart/
+dumps/
+screenshots/
+.env
+*.docx
+*.pdf
+report.html

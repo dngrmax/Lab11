@@ -1,0 +1,7 @@
+.env
+
+/dumps/*.sql
+!/dumps/.gitkeep
+
+/opencart/*
+!/opencart/.gitkeep
