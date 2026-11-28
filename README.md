@@ -29,7 +29,7 @@ MYSQL_USER=user
 5. Импортировать дамп базы данных:
 
 ```bash
-docker compose exec -T db sh -c 'mysql -uocstore -p"$MYSQL_PASSWORD" oc' < dumps/opencart_local.sql
+docker compose exec -T db sh -c 'mysql -u"$MYSQL_USER" -p"$MYSQL_PASSWORD" "$MYSQL_DATABASE"' < dumps/opencart_local.sql
 ```
 
 6. В файлах `opencart/config.php` и `opencart/admin/config.php` указать параметры подключения к базе данных:
